@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Júlia!
 
-<!--
-**Juliasantosmelo/Juliasantosmelo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou apaixonada por tecnologia, criatividade e tudo que envolve aprender e compartilhar conhecimento. Aqui no GitHub você vai encontrar meus experimentos, estudos e projetos que refletem minha jornada como desenvolvedora (e curiosa profissional de muitas áreas!).
 
-Here are some ideas to get you started:
+## ✨ Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Estudante de ads 
+- 💻 Interessada em desenvolvimento web, banco de dados, front end, back end  e soluções criativas
+- 📚 Sempre aprendendo algo novo — ultimamente me aventurando em Python
+- 🎨 Amo misturar tecnologia com arte e design
+- 🌱 Acredito que código é uma forma de expressão
+
+## 🚀 O que você vai encontrar por aqui
+
+- Projetos pessoais e acadêmicos
+- Repositórios de estudo e anotações
+- Algumas ideias malucas que talvez façam sentido um dia 😄
+
+## 📫 Vamos conversar?
+
+Se quiser trocar ideias, colaborar ou só bater um papo sobre tecnologia e criatividade, me chama por aqui ou nas redes:
+
+- [LinkedIn] www.linkedin.com/in/júlia-melo-2038b9371
+- [Instagram] (https://www.instagram.com/julia_meloo01/)
+- [Email] juliasantosmelo504@gmail.com
+
+---
